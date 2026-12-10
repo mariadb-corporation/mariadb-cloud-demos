@@ -30,10 +30,18 @@ Tested on macOS (arm64) with the MariaDB 12.3.2 client and Python 3.14.
 
 ## Quick start
 
+### 0. Clone the repository
+
+Skip this if you already have it:
+
+```bash
+git clone https://github.com/mariadb-corporation/mariadb-cloud-demos.git
+cd mariadb-cloud-demos
+```
+
 ### 1. Set up
 
 ```bash
-git clone <this repository> mariadb-exa-tpch
 cd mariadb-exa-tpch
 cp exa.cnf.example exa.cnf
 chmod 600 exa.cnf
