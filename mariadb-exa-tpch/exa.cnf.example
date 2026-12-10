@@ -1,0 +1,7 @@
+# Copy to exa.cnf, fill in the values from the service's connection details in the MariaDB Cloud portal,
+# and keep it private: chmod 600 exa.cnf
+[client]
+host=<service-host>
+user=<user>
+password=<password>
+ssl-verify-server-cert
